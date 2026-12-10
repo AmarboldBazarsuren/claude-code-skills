@@ -12,6 +12,13 @@ Production-grade skills and a subagent for [Claude Code](https://docs.anthropic.
 
 ## Install
 
+**One command** (via [skills.sh](https://skills.sh)):
+```bash
+npx skills add AmarboldBazarsuren/claude-code-skills
+```
+
+**Or manually** —
+
 **Skills** (available in every project):
 ```bash
 git clone https://github.com/AmarboldBazarsuren/claude-code-skills
