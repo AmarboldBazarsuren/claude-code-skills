@@ -38,14 +38,9 @@ Start a new Claude Code session and type `/site-audit https://your-site.com`.
 ## Example: `/site-audit` on a real site
 A real run produced grades per area (SEO C, Speed C+, Mobile B+, Security D), measured evidence (response time, page weight, missing `robots.txt`/sitemap, no security headers, 1.1 MB hero assets) and 10 fixes with exact code — e.g. the 4 nginx headers to add. Freelancers: send it as a free audit to win the client.
 
-## Want more?
-These are part of larger packs by **Amarbold Labs**:
+## Keep your agent from losing your work
 
-- **[Claude Code Skill Pack](https://boldbazaar.gumroad.com/l/claude-code-skill-pack)** — 10 skills: landing pages, 30-day content, cold outreach, site audits, client proposals, freelance pipeline, competitor teardowns, repo onboarding, ship checks, bug hunting — $19
-- **[Subagents Pack](https://boldbazaar.gumroad.com/l/claude-code-subagents)** — 10 specialist agents: reviewer, security auditor, test writer, debugger, refactorer, perf, SQL, API design, docs, copy — $12
-- **[Hooks Pack](https://boldbazaar.gumroad.com/l/claude-code-hooks)** — 8 safety & automation hooks: block `rm -rf`/force-push/secrets/.env edits, auto-format, lint, notifications, status line — $14
-- **[CLAUDE.md Templates](https://boldbazaar.gumroad.com/l/claude-md-templates)** — 12 production stacks + writing guide — $9
-- **[Prompt Library](https://boldbazaar.gumroad.com/l/claude-code-prompts)** — 108 prompts that ship real work — $12
+**[BoldGuard](https://github.com/AmarboldBazarsuren/boldguard)** — a safety layer for Claude Code: blocks commands that can't be undone (`git reset --hard`, `rm -rf /`, force-push to main, `DROP TABLE`), keeps API keys out of source files, and (Pro) snapshots files before the agent edits or deletes them, with one-command restore — even after `rm`. Free core: `npx github:AmarboldBazarsuren/boldguard init` · Pro: [amarbold.com](https://amarbold.com/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-skills)
 
 ## Contributing
 Issues and PRs welcome — especially real-world results and edge cases where a skill could do better.
