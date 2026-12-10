@@ -40,7 +40,7 @@ A real run produced grades per area (SEO C, Speed C+, Mobile B+, Security D), me
 
 ## Keep your agent from losing your work
 
-**[BoldGuard](https://github.com/AmarboldBazarsuren/boldguard)** — a safety layer for Claude Code: blocks commands that can't be undone (`git reset --hard`, `rm -rf /`, force-push to main, `DROP TABLE`), keeps API keys out of source files, and (Pro) snapshots files before the agent edits or deletes them, with one-command restore — even after `rm`. Free core: `npx github:AmarboldBazarsuren/boldguard init` · Pro: [amarbold.com](https://amarbold.com/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-skills)
+**[Tengvori](https://github.com/AmarboldBazarsuren/tengvori)** is a local safety and recovery layer for Claude Code. It blocks commands that can't be undone (`git reset --hard`, recursive deletes of your home or project folder, force-push to main, `DROP TABLE`), keeps API keys out of source files, and saves a verified copy of files before the agent edits or deletes them, with one-command restore. Free core, no account: `npx github:AmarboldBazarsuren/tengvori init` · [tengvori.com](https://tengvori.com/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-skills)
 
 ## Contributing
 Issues and PRs welcome — especially real-world results and edge cases where a skill could do better.
