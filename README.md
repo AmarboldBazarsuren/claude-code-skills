@@ -38,10 +38,6 @@ Start a new Claude Code session and type `/site-audit https://your-site.com`.
 ## Example: `/site-audit` on a real site
 A real run produced grades per area (SEO C, Speed C+, Mobile B+, Security D), measured evidence (response time, page weight, missing `robots.txt`/sitemap, no security headers, 1.1 MB hero assets) and 10 fixes with exact code — e.g. the 4 nginx headers to add. Freelancers: send it as a free audit to win the client.
 
-## Keep your agent from losing your work
-
-**[Tengvori](https://github.com/AmarboldBazarsuren/tengvori)** is a local safety and recovery layer for Claude Code. It blocks commands that can't be undone (`git reset --hard`, recursive deletes of your home or project folder, force-push to main, `DROP TABLE`), keeps API keys out of source files, and saves a verified copy of files before the agent edits or deletes them, with one-command restore. Free core, no account: `npx github:AmarboldBazarsuren/tengvori init` · [tengvori.com](https://tengvori.com/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-skills)
-
 ## Contributing
 Issues and PRs welcome — especially real-world results and edge cases where a skill could do better.
 
